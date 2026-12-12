@@ -465,5 +465,15 @@
   "notes": [
    "Improves David Cantrell's June 2007 configuration (0.0241461…) by 1.13%: Hanyu Yang's exactly certified construction (August 2026), structurally different from Cantrell's. Found again independently by agunet with Claude (November 2026) and by Nathan Sudermann-Merx (December 2026)."
   ]
+ },
+ "circle/12": {
+  "value": {
+   "exact_poly": {
+    "poly": "9834496*x**6 + 1340928*x**4 + 182736*x**2 - 2187",
+    "near": 0.10491538284,
+    "which": "unique positive",
+    "note": "from the cubic 7t³ + 3t² = 1 for the inner radius t, with πA = √3 t(1 − t)/4"
+   }
+  }
  }
 }

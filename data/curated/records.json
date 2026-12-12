@@ -139,7 +139,10 @@
    "name": "F. Comellas and J. Yebra",
    "date": "December 2001"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Completely symmetric",
   "notes": []
@@ -152,7 +155,10 @@
    "name": "Peter Karpov",
    "date": "August 2011"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Not symmetric",
   "notes": []
@@ -572,7 +578,10 @@
    "name": "AlphaEvolve",
    "date": "June 2025"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Reflectional symmetry",
   "notes": []
@@ -585,7 +594,10 @@
    "name": "David Cantrell",
    "date": "July 2006"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Completely symmetric",
   "notes": []
@@ -598,7 +610,10 @@
    "name": "Tej Stead",
    "date": "July 2026"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Not symmetric",
   "notes": []
@@ -1043,7 +1058,10 @@
    "name": "AlphaEvolve",
    "date": "June 2025"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "No symmetry",
   "notes": []
@@ -1056,7 +1074,10 @@
    "name": "Tej Stead",
    "date": "July 2026"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "No symmetry",
   "notes": []
@@ -1445,7 +1466,10 @@
    "name": "David Cantrell",
    "date": "August 2006"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
@@ -1461,7 +1485,10 @@
    "name": "David Cantrell",
    "date": "2006–2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
@@ -1476,7 +1503,10 @@
    "name": "David Cantrell",
    "date": "June 2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
@@ -1491,7 +1521,10 @@
    "name": "David Cantrell",
    "date": "June 2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [

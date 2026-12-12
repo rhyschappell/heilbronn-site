@@ -7,6 +7,10 @@
   {
    "date": "2026-07",
    "text": "0.0265565 — Tej Stead, current record"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.02655652891977558013… and the optimal configuration is unique up to affine symmetries of the triangle. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "square/13": [
@@ -17,6 +21,10 @@
   {
    "date": "2026-08",
    "text": "0.0270199167 — in-basin tightening of Karpov's coordinates (this site)"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum is 0.02701991666911136174… and the optimal configuration is unique up to square symmetries. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "square/15": [
@@ -135,10 +143,20 @@
    "text": "solved to global optimality within solver tolerances by Nathan Sudermann-Merx (arXiv:2603.11107 v3), confirming the Comellas–Yebra configuration; numerically optimal, not a rigorous proof"
   }
  ],
+ "square/11": [
+  {
+   "date": "2026-12-12",
+   "text": "The configuration found by Michael Goldberg is the unique maximizer up to square symmetries. Tomás Correia previously proved the sharp bound of 1/27. Uniqueness proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
  "square/12": [
   {
    "date": "2026-08-21",
    "text": "value identified as the unique real root of 64A³ + 80A² + 28A − 1 = 0 (this site, from the published closed-form configuration)"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The Comellas–Yebra configuration is optimal and unique up to square symmetries. The value is the positive root of 64A³ + 80A² + 28A − 1 = 0. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "square/14": [
@@ -221,6 +239,18 @@
    "text": "value identified as the smallest positive root of 4608A⁵ − 10752A⁴ + 9824A³ − 3712A² + 482A − 9 = 0.022272877128981… (this site, from the symmetry-reduced tie system)"
   }
  ],
+ "convex/14": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum is 0.02783558051755373405… and, up to affine maps, every extremizer has the same twelve-point core and two vertices that move independently along segments. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
+ "convex/15": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum is 0.02456405561323089388… and the optimal configuration is unique up to affine maps. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
  "convex/20": [
   {
    "date": "2026-09-15",
@@ -255,12 +285,20 @@
   {
    "date": "2026-09-15",
    "text": "coordinates replaced by the exact tie-system solution (30 decimals); value identified as the smallest positive root of 386726293821797392786129A¹⁶ + 5390497410699904416698271A¹⁵ + 9150784972225868037074965A¹⁴ + 29882099349975917905402053A¹³ + 96907959773628435631853994A¹² + 8630833231832902477977498A¹¹ + 163485900461635219362256358A¹⁰ − 73728098063632444097933977A⁹ − 62591326820175894704348590A⁸ + 19409148088019531147406410A⁷ + 8189217351544212941245001A⁶ − 440725435064635936977209A⁵ − 172988796750685677368738A⁴ + 6949815954004975270119A³ + 907432336598652742572A² − 61466944226230595232A + 1011466570038909840 = 0.036529889880030… (this site, from the symmetry-reduced tie system)"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.03652988988003021642… and the optimal configuration is unique up to affine symmetries of the triangle. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "triangle/12": [
   {
    "date": "2026-09-15",
    "text": "coordinates replaced by the exact tie-system solution (30 decimals); value identified as the smallest positive root of 729A⁶ − 291168A⁵ + 390241A⁴ − 43317A³ − 4386A² + 5A + 5 = 0.031004781743525… (this site, from the symmetry-reduced tie system)"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.03100478174352544663… and the optimal configuration is unique up to affine symmetries of the triangle. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "triangle/16": [
@@ -381,6 +419,30 @@
   {
    "date": "2026-11-23",
    "text": "computer-assisted proof of optimality by Ethan Hendren: the known configuration (David Cantrell, June 2007) is optimal and unique up to symmetry, with value 0.0433767406780570017601...; an affine normalization to eight contact families, an exact cell-graph search and exactly checked certificates, with a certified second-order basin around the optimum; every split and closure, 16,166 shards and 92,003,233 closures, is replayed in exact arithmetic by a separate checker that does not use the search code; trace, checker and release receipt archived on Zenodo; AI-assisted, and so far replayed only by its author"
+  }
+ ],
+ "circle/11": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.03626762919150183034… and the optimal configuration is unique up to disk symmetries. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
+ "circle/12": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is √3 t(1 − t)/(4π), where t is the positive root of 7t³ + 3t² = 1. The optimal configuration is unique up to disk symmetries. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
+ "circle/13": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.02727590178180372186… and every extremizer has a fixed twelve-point core up to disk symmetries, with one point free in the intersection of the disk with two half-planes. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
+  }
+ ],
+ "circle/14": [
+  {
+   "date": "2026-12-12",
+   "text": "The optimum per unit area is 0.02441942486826490807… and every extremizer has a fixed twelve-point core up to disk symmetries. Two points move independently, each in the intersection of the disk with five half-planes. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
  ],
  "convex/11": [

@@ -154,6 +154,48 @@
    "url": "https://github.com/rhyschappell/heilbronn-n14-exact",
    "title": "R. Chappell, Exact realization of the best-known n=14 Heilbronn configuration (2026), github.com/rhyschappell/heilbronn-n14-exact"
   },
+  "chappell-2026-hulls": {
+   "kind": "web",
+   "url": "https://zenodo.org/records/25134829/files/extensions.pdf",
+   "title": "R. Chappell, Overlapping deletions and the Heilbronn problem in a convex body (PDF, December 2026)"
+  },
+  "biktim-2026-circle11": {
+   "kind": "web",
+   "url": "https://baturbiktim.com/research/eleven-points-in-a-disk/",
+   "title": "B. Bıktım, Eleven points in a disk, Observation 009 (local optimality, December 2026)"
+  },
+  "chappell-2026-disks": {
+   "kind": "web",
+   "url": "https://zenodo.org/records/25134829/files/disks.pdf",
+   "title": "R. Chappell, Eleven and twelve points in a disk (PDF, December 2026)"
+  },
+  "chappell-2026-cores": {
+   "kind": "web",
+   "url": "https://zenodo.org/records/25134829/files/cores.pdf",
+   "title": "R. Chappell, Rigid cores and free points in the Heilbronn problem for a disk (PDF, December 2026)"
+  },
+  "correia-2026-square11": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.24895662",
+   "url": "https://doi.org/10.5281/zenodo.24895662",
+   "title": "T. Correia, The eleven-point Heilbronn value in the unit square is 1/27 (computer-assisted), Zenodo (December 2026)"
+  },
+  "schubr-2026-symmetric11": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.24801510",
+   "url": "https://doi.org/10.5281/zenodo.24801510",
+   "title": "S. Schubr, Eleven points in a square: a symmetric Heilbronn optimum and a strict upper bound, Zenodo (December 2026)"
+  },
+  "chappell-2026-polygons": {
+   "kind": "web",
+   "url": "https://zenodo.org/records/25134829/files/polygons.pdf",
+   "title": "R. Chappell, Heilbronn configurations in squares and triangles (PDF, December 2026)"
+  },
+  "chappell-2026-verification": {
+   "kind": "web",
+   "url": "https://zenodo.org/records/25134829/files/heilbronn-optimality.zip",
+   "title": "R. Chappell, Optimal Heilbronn configurations, verification code and certificates (ZIP), Zenodo (December 2026)"
+  },
   "stead-2026-lean-convex": {
    "kind": "web",
    "url": "https://github.com/tejstead/heilbronn-site/tree/main/proofs/palomar/heilbronn-convex",
@@ -314,13 +356,21 @@
    "comellas-yebra-2002"
   ],
   "square/11": [
-   "goldberg-1972"
+   "goldberg-1972",
+   "correia-2026-square11",
+   "schubr-2026-symmetric11",
+   "chappell-2026-polygons",
+   "chappell-2026-verification"
   ],
   "square/12": [
-   "comellas-yebra-2002"
+   "comellas-yebra-2002",
+   "chappell-2026-polygons",
+   "chappell-2026-verification"
   ],
   "square/13": [
-   "repo-spiralulam"
+   "repo-spiralulam",
+   "chappell-2026-polygons",
+   "chappell-2026-verification"
   ],
   "square/14": [
    "repo-spiralulam",
@@ -342,7 +392,17 @@
    "chen-zeng-zhou-2014"
   ],
   "triangle/11": [
-   "alphaevolve-2025"
+   "alphaevolve-2025",
+   "chappell-2026-polygons",
+   "chappell-2026-verification"
+  ],
+  "triangle/12": [
+   "chappell-2026-polygons",
+   "chappell-2026-verification"
+  ],
+  "triangle/13": [
+   "chappell-2026-polygons",
+   "chappell-2026-verification"
   ],
   "convex/6": [
    "dress-yang-zeng-1995"
@@ -351,7 +411,13 @@
    "alphaevolve-2025"
   ],
   "convex/14": [
-   "alphaevolve-2025"
+   "alphaevolve-2025",
+   "chappell-2026-hulls",
+   "chappell-2026-verification"
+  ],
+  "convex/15": [
+   "chappell-2026-hulls",
+   "chappell-2026-verification"
   ],
   "convex/7": [
    "yang-zeng-1995-convex7"
@@ -422,22 +488,31 @@
   "circle/11": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "yang-2026-disk"
+   "yang-2026-disk",
+   "biktim-2026-circle11",
+   "chappell-2026-disks",
+   "chappell-2026-verification"
   ],
   "circle/12": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "yang-2026-disk"
+   "yang-2026-disk",
+   "chappell-2026-disks",
+   "chappell-2026-verification"
   ],
   "circle/13": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "yang-2026-disk"
+   "yang-2026-disk",
+   "chappell-2026-cores",
+   "chappell-2026-verification"
   ],
   "circle/14": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "yang-2026-disk"
+   "yang-2026-disk",
+   "chappell-2026-cores",
+   "chappell-2026-verification"
   ],
   "circle/15": [
    "friedman-circles",
@@ -466,18 +541,29 @@
   "square/6": "yang-zhang-zeng-1992",
   "square/7": "chen-zeng-2011",
   "square/8": "dehbi-zeng-2022",
+  "square/12": "chappell-2026-polygons",
+  "square/13": "chappell-2026-polygons",
   "triangle/6": "yang-zhang-zeng-1992",
   "convex/6": "dress-yang-zeng-1995",
   "convex/7": "yang-zeng-1995-convex7",
   "triangle/7": "zeng-chen-2019-triangle7",
   "convex/5": "palomar-2026-heilbronn-convex-3-8",
   "convex/8": "palomar-2026-heilbronn-convex-3-8",
+  "convex/14": "chappell-2026-hulls",
+  "convex/15": "chappell-2026-hulls",
   "triangle/9": "hendren-2026-triangle9",
   "triangle/8": "hendren-2026-triangle8",
   "triangle/10": "hendren-2026-triangle10",
+  "triangle/11": "chappell-2026-polygons",
+  "triangle/12": "chappell-2026-polygons",
+  "triangle/13": "chappell-2026-polygons",
   "circle/8": "hendren-2026-disk8",
   "circle/9": "hendren-2026-disk9",
   "circle/10": "hendren-2026-disk10",
+  "circle/11": "chappell-2026-disks",
+  "circle/12": "chappell-2026-disks",
+  "circle/13": "chappell-2026-cores",
+  "circle/14": "chappell-2026-cores",
   "circle/4": "hendren-2026-disk8",
   "convex/9": "hendren-2026-convex9",
   "convex/10": "hendren-2026-convex10",
